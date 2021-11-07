@@ -28,7 +28,7 @@ Double Ramp | Triple Ramp
 
 ## Rim
 
-Rim toggle allows to enable rim (Fresnel) reflections.
+Rim toggle enables rim (Fresnel) reflections.
 
 Rim On | Rim Off
 -----------|----------
