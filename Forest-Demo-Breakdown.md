@@ -20,7 +20,7 @@ Ramp Smoothness=0.713 | Ramp Smoothness=0.11
 -----------|----------
 ![Ramp Smoothness=0.713](forest_demo_images/ramp_smoothness_0_713.png) | ![Ramp Smoothness=0.11](forest_demo_images/shadow_tint_alpha50.png)
 
-The shader supports triples ramps out of the box (Triple Ramp toggle). The position of the second step is also controllable.
+The shader supports triple step ramps out of the box (Triple Ramp toggle). The position of the second step is also controllable.
 
 Double Ramp | Triple Ramp
 -----------|----------
