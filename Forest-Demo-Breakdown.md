@@ -73,7 +73,7 @@ SSAO Off
 The demo relies on [UnityFx.Outline](https://github.com/Arvtesh/UnityFx.Outline) package. More details on how to configure it for URP are available in the [official README](https://github.com/Arvtesh/UnityFx.Outline#integration-with-universal-render-pipeline-urp).
 
 Outline On
-![]Outline On(forest_demo_images/env_lighting_0_14.png)
+![Outline On](forest_demo_images/env_lighting_0_14.png)
 
 Outline Off
 ![Outline Off](forest_demo_images/no_outline.png)
