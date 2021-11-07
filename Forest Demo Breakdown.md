@@ -60,14 +60,18 @@ Additional Lights are enabled by default in the shader. Make sure they are enabl
 
 Screen Space Ambient Occlusion is an image effect that adds shadows near objects' intersections (such areas are assumed to "trap" light rays). The toon shader supports URP's SSAO out of the box. Documentation for SSAO is available [here](https://docs.unity3d.com/Packages/com.unity.render-pipelines.universal@13.1/manual/post-processing-ssao.html).
 
-SSAO On | SSAO Off
------------|----------
-![](forest_demo_images/env_lighting_0_14.png) | ![](forest_demo_images/ssao_off.png)
+SSAO On
+![](forest_demo_images/env_lighting_0_14.png)
+
+SSAO Off
+![](forest_demo_images/ssao_off.png)
 
 ## Outline
 
 The demo relies on [UnityFx.Outline](https://github.com/Arvtesh/UnityFx.Outline) package. More details on how to configure it for URP are available in the [official README](https://github.com/Arvtesh/UnityFx.Outline#integration-with-universal-render-pipeline-urp).
 
-Outline On | Outline Off
------------|----------
-![](forest_demo_images/env_lighting_0_14.png) | ![](forest_demo_images/no_outline.png)
+Outline On
+![](forest_demo_images/env_lighting_0_14.png) 
+
+Outline Off
+![](forest_demo_images/no_outline.png)
