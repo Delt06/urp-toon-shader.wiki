@@ -46,14 +46,6 @@ Bloom Off | Bloom On
 -----------|----------
 ![Bloom Off](forest_demo_images/rim.png) | ![Bloom On](forest_demo_images/triple_ramp.png)
 
-## Environment Lighting
-
-By default, shader applied environment lighting to objects. However, it's intensity should be configured to avoid overexposed image.
-
-Intensity Multiplier=0 | Intensity Multiplier=0.14 | Intensity Multiplier=1
------------|----------|----------
-![Intensity Multiplier=0](forest_demo_images/env_lighting_0.png) | ![Intensity Multiplier=0.14](forest_demo_images/env_lighting_0_14.png) | ![Intensity Multiplier=1](forest_demo_images/env_lighting_1.png)
-
 ## Additional Lights
 
 Additional Lights are enabled by default in the shader. Make sure they are enabled in `UniversalRenderPipelineAsset`. Additional lights use the same ramp that is used for the main light.
