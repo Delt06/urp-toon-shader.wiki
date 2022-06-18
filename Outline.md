@@ -1,0 +1,63 @@
+The package comes with a lightweight outline effect.
+
+It is based on the old technique of drawing objects twice.
+While the first time it is rendered as usual, during the second pass the shader inflates the mesh along the direction of normals.
+In addition, only the back faces are drawn.
+
+Outline | No Outline
+-----------|----------
+![Outline](outline_images/demo_outline.jpg) | ![No Outline](outline_images/demo_no_outline.jpg)
+
+## Outline configuration guide
+
+### Step 1. Create an outline material
+
+Create a new material using `DELTation/Inverted Hull Outline` shader:
+
+![Material](outline_images/outline_material.jpg)
+
+Here you can configure the color and the scale (i.e., thickness) of the outline.
+
+In addition, you can toggle the `Clip Space` option.
+Generally, it should be enabled to account for perspective distortion.
+
+### Step 2. Create a layer (Optional)
+
+If you want only specific objects to have outlines, it is necessary for them to be on a separate layer. For example, you can create a dedicated layer for objects with outlines. Is is sufficient to only mark renderers with this layer.
+
+![Layer](outline_images/layer.jpg)
+
+### Step 3. Configure outline render pass
+
+Locate your renderer asset.
+By default, it should be named something like `UniversalRenderPipelineAsset_Renderer`.
+In the Inspector of the renderer, click `Add Renderer Feature/Render Objects`
+
+Configure your pass as in the following picture.
+Note:
+
+- Name of the pass can be any
+- Material should be the one you created in `Step 1`
+
+![Default Settings](outline_images/outline_default_settings.jpg)
+
+If everything was done correctly, you should now see the outline in the Game View. If the effect is working but you have artifacts, consider reading through the following sections to find a solution.
+
+### Issue 1. Outlines of objects with sharp normals get disconnected
+
+![Outline Issue. Disconnected](outline_images/outline_issue_disconnected.jpg)
+
+Outlines of objects with sharp normals get disconnected. Unfortunately, this cannot only be fixed by smoothing normals.
+In future versions, we will try to create a native workaround for that (see [the issue](https://github.com/Delt06/urp-toon-shader/issues/45)).
+
+### Issue 2. Outlines get through the objects
+
+![Outline Issue. Intersection](outline_images/outline_issue_intersection.jpg)
+
+Depending on the geometry of the objects, this can happen quite frequently.
+If it is especially noticeable in you scenario, consider these workarounds:
+
+1. Tweak `Offset Factor` property of the outline material. Note, however, that increasing it too high may introduce other artifacts.
+2. Ensure objects are always on top of the outlines. The required settings are presented in the following picture (see the settings under the `Depth` checkbox):
+
+![Alternative Settings](outline_images/outline_alternative_settings.jpg)
