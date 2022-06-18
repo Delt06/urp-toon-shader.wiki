@@ -46,9 +46,20 @@ If everything was done correctly, you should now see the outline in the Game Vie
 ### Issue 1. Outlines of objects with sharp normals get disconnected
 
 ![Outline Issue. Disconnected](outline_images/outline_issue_disconnected.jpg)
+![Outline Issue. Disconnected but Fixed](outline_images/outline_issue_disconnected_fixed.jpg)
 
-Outlines of objects with sharp normals get disconnected. Unfortunately, this cannot only be fixed by smoothing normals.
-In future versions, we will try to create a native workaround for that (see [the issue](https://github.com/Delt06/urp-toon-shader/issues/45)).
+Outlines of objects with sharp normals get disconnected. Unfortunately, this can only be fixed by smoothing normals.
+
+The package is bundled with a tool to fix sharp normals.
+There are two modes:
+
+- Add `SmoothedNormals` to the name of the imported model. The asset post-processor will pick up the model and compute smoothed normals. Note that the smoothed normals are written to `UV2` vertex attribute, therefore the appearance of the object will not change. You can specify the smoothing angle by appending a number to the suffix (e.g., use `SmoothedNormals90` for 90 degrees).
+- Go to `Window/URP Toon Shader/Normals Smoothing Utility` and follow the instructions. It will create a new mesh asset.
+
+After the smoothed normals are computed, enable `Custom Normals` option on the outline material.
+
+Since it will apply to all objects with outline (even to those without custom normals), you may have to create another outline pass.
+That is, you will have one for usual objects and another for the ones with custom normals.
 
 ### Issue 2. Outlines get through the objects
 
