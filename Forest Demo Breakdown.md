@@ -1,4 +1,4 @@
-This pages describes the major points about how the forest demo was created.
+This page describes the major points about how the forest demo was created.
 
 ## Ramp
 
