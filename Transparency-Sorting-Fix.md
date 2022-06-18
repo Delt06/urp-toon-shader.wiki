@@ -14,8 +14,8 @@ By default, it should be named `UniversalRenderPipelineAsset_Renderer`.
 In the Inspector, click `Add Renderer Feature/Render Objects`.
 Configure the pass as follows. Note:
 
-- The name of the pass can be any
-- You can set the `Layer Mask` to limit the effect to certain objects only
+- The name of the pass can be any.
+- You can set the `Layer Mask` to limit the effect to certain objects only.
 - The `LightMode Tags` should be exactly like specified. `DepthOnly` is the name of the pass, which is implemented to only write to depth buffer.
 
 ![Depth Pre-Pass](transparency_sorting_fix_images/depth_pre_pass.jpg)
