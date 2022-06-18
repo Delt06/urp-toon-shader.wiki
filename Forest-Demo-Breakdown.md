@@ -20,7 +20,7 @@ Ramp Smoothness=0.713 | Ramp Smoothness=0.11
 -----------|----------
 ![Ramp Smoothness=0.713](forest_demo_images/ramp_smoothness_0_713.png) | ![Ramp Smoothness=0.11](forest_demo_images/shadow_tint_alpha50.png)
 
-The shader supports triples ramps out of the box (Triple Ramp toggle). The position of the second step is also controllable.
+The shader supports triple step ramps out of the box (Triple Ramp toggle). The position of the second step is also controllable.
 
 Double Ramp | Triple Ramp
 -----------|----------
@@ -28,7 +28,7 @@ Double Ramp | Triple Ramp
 
 ## Rim
 
-Rim toggle allows to enable rim (Fresnel) reflections.
+Rim toggle enables rim (Fresnel) reflections.
 
 Rim On | Rim Off
 -----------|----------
@@ -45,14 +45,6 @@ Rim color supports HDR, which can be used for bloom. To implement bloom, one sho
 Bloom Off | Bloom On
 -----------|----------
 ![Bloom Off](forest_demo_images/rim.png) | ![Bloom On](forest_demo_images/triple_ramp.png)
-
-## Environment Lighting
-
-By default, shader applied environment lighting to objects. However, it's intensity should be configured to avoid overexposed image.
-
-Intensity Multiplier=0 | Intensity Multiplier=0.14 | Intensity Multiplier=1
------------|----------|----------
-![Intensity Multiplier=0](forest_demo_images/env_lighting_0.png) | ![Intensity Multiplier=0.14](forest_demo_images/env_lighting_0_14.png) | ![Intensity Multiplier=1](forest_demo_images/env_lighting_1.png)
 
 ## Additional Lights
 
@@ -73,7 +65,7 @@ SSAO Off
 The demo relies on [UnityFx.Outline](https://github.com/Arvtesh/UnityFx.Outline) package. More details on how to configure it for URP are available in the [official README](https://github.com/Arvtesh/UnityFx.Outline#integration-with-universal-render-pipeline-urp).
 
 Outline On
-![]Outline On(forest_demo_images/env_lighting_0_14.png)
+![Outline On](forest_demo_images/env_lighting_0_14.png)
 
 Outline Off
 ![Outline Off](forest_demo_images/no_outline.png)
