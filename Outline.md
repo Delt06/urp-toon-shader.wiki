@@ -48,7 +48,7 @@ If everything was done correctly, you should now see the outline in the Game Vie
 ![Outline Issue. Disconnected](outline_images/outline_issue_disconnected.jpg)
 ![Outline Issue. Disconnected but Fixed](outline_images/outline_issue_disconnected_fixed.jpg)
 
-Outlines of objects with sharp normals get disconnected. Unfortunately, this can only be fixed by smoothing normals.
+Unfortunately, this can only be fixed by smoothing normals.
 
 The package is bundled with a tool to fix sharp normals.
 There are two modes:
