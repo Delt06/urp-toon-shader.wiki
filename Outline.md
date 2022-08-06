@@ -23,7 +23,7 @@ Generally, it should be enabled to account for perspective distortion.
 
 ### Step 2. Create a layer (Optional)
 
-If you want only specific objects to have outlines, it is necessary for them to be on a separate layer. For example, you can create a dedicated layer for objects with outlines. Is is sufficient to only mark renderers with this layer.
+If you want only specific objects to be outlined, it is necessary for them to be on a separate layer. For example, you can create a dedicated layer for objects with outlines. It is sufficient to only mark renderers with this layer.
 
 ![Layer](outline_images/layer.jpg)
 
@@ -53,12 +53,12 @@ Unfortunately, this can only be fixed by smoothing normals.
 The package is bundled with a tool to fix sharp normals.
 There are two modes:
 
-- Add `SmoothedNormals` to the name of the imported model. The asset post-processor will pick up the model and compute smoothed normals. Note that the smoothed normals are written to `UV2` vertex attribute, therefore the appearance of the object will not change. You can specify the smoothing angle by appending a number to the suffix (e.g., use `SmoothedNormals90` for 90 degrees).
+- Add `SmoothedNormals` to the name of the imported model. The asset post-processor will pick up the model and compute smoothed normals. Note that the smoothed normals are written to the `UV2` vertex attribute, therefore the appearance of the object will not change. You can specify the smoothing angle by appending a number to the suffix (e.g., use `SmoothedNormals90` for 90 degrees).
 - Go to `Window/URP Toon Shader/Normals Smoothing Utility` and follow the instructions. It will create a new mesh asset.
 
-After the smoothed normals are computed, enable `Custom Normals` option on the outline material.
+After the smoothed normals are computed, enable the `Custom Normals` option on the outline material.
 
-Since it will apply to all objects with outline (even to those without custom normals), you may have to create another outline pass.
+Since it will apply to all objects with outlines (even those without custom normals), you may have to create another outline pass.
 That is, you will have one for usual objects and another for the ones with custom normals.
 
 ### Issue 2. Outlines get through the objects
@@ -66,7 +66,7 @@ That is, you will have one for usual objects and another for the ones with custo
 ![Outline Issue. Intersection](outline_images/outline_issue_intersection.jpg)
 
 Depending on the geometry of the objects, this can happen quite frequently.
-If it is especially noticeable in you scenario, consider these workarounds:
+If it is especially noticeable in your scenario, consider these workarounds:
 
 1. Tweak `Offset Factor` property of the outline material. Note, however, that increasing it too high may introduce other artifacts.
 2. Ensure objects are always on top of the outlines. The required settings are presented in the following picture (see the settings under the `Depth` checkbox):
