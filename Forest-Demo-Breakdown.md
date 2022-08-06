@@ -14,13 +14,13 @@ Ramp Threshold=0.187 | Ramp Threshold=-0.23
 -----------|----------
 ![Ramp Threshold=0.187](forest_demo_images/ramp_threshold_0_187.png) | ![Ramp Threshold=-0.23](forest_demo_images/shadow_tint_alpha50.png)
 
-Ramp Smoothness controls the rate at which bright area changes into dark.
+Ramp Smoothness controls the rate at which a bright area changes into the dark.
 
 Ramp Smoothness=0.713 | Ramp Smoothness=0.11
 -----------|----------
 ![Ramp Smoothness=0.713](forest_demo_images/ramp_smoothness_0_713.png) | ![Ramp Smoothness=0.11](forest_demo_images/shadow_tint_alpha50.png)
 
-The shader supports triple step ramps out of the box (Triple Ramp toggle). The position of the second step is also controllable.
+The shader supports triple-step ramps out of the box (Triple Ramp toggle). The position of the second step is also controllable.
 
 Double Ramp | Triple Ramp
 -----------|----------
@@ -37,8 +37,8 @@ Rim On | Rim Off
 Rim color supports HDR, which can be used for bloom. To implement bloom, one should:
 
 - Enable `HDR` in `UniversalRenderPipelineAsset`
-- Enable `Post Processing` toggle on camera
-- Add `Volume` component to camera, create a profile
+- Enable the `Post Processing` toggle on the camera
+- Add the `Volume` component to the camera, create a profile
 - Click `Add Override/Post Processing/Bloom` and configure bloom's parameters
   - [Bloom parameters documentation](https://docs.unity3d.com/Packages/com.unity.render-pipelines.universal@13.1/manual/post-processing-bloom.html)
 
@@ -62,7 +62,7 @@ SSAO Off
 
 ## Outline
 
-The demo relies on [UnityFx.Outline](https://github.com/Arvtesh/UnityFx.Outline) package. More details on how to configure it for URP are available in the [official README](https://github.com/Arvtesh/UnityFx.Outline#integration-with-universal-render-pipeline-urp).
+The demo relies on [UnityFx.Outline](https://github.com/Arvtesh/UnityFx.Outline) package. More details on configuring it for URP are available in the [official README](https://github.com/Arvtesh/UnityFx.Outline#integration-with-universal-render-pipeline-urp).
 
 Outline On
 ![Outline On](forest_demo_images/env_lighting_0_14.png)
