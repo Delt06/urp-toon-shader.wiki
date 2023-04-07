@@ -48,7 +48,7 @@ If everything was done correctly, you should now see the outline in the Game Vie
 ![Outline Issue. Disconnected](outline_images/outline_issue_disconnected.jpg)
 ![Outline Issue. Disconnected but Fixed](outline_images/outline_issue_disconnected_fixed.jpg)
 
-Unfortunately, this can only be fixed by smoothing normals. The simplest way to do so is to go to model import settings, set `Normals` to `Calculate`, and choose a high enough `Smoothing Angle`. This, however, impacts how objects react to lighting, thus it may not be appropriate for some use cases.
+Unfortunately, this can only be fixed by smoothing normals. The simplest way to do so is to go to model import settings, set `Normals` to `Calculate`, and choose a high enough `Smoothing Angle`. This, however, impacts how objects react to lighting, thus it might not be appropriate for some use cases.
 
 
 Alternatively, one can use the tool bundled with the package to fix sharp normals.
