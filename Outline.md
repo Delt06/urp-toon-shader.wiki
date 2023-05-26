@@ -73,3 +73,6 @@ If it is especially noticeable in your scenario, consider these workarounds:
 2. Ensure objects are always on top of the outlines. The required settings are presented in the following picture (see the settings under the `Depth` checkbox):
 
 ![Alternative Settings](outline_images/outline_alternative_settings.jpg)
+
+The second option, however, will make outlines disappear if they are rendered right on top of a skybox. Skybox is rendered after opaque geometry and will overwrite the outlines since, in this case, they do not write to the depth buffer.
+
